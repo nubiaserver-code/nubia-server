@@ -1,0 +1,285 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUBIA SERVER | Premium Bedrock Survival</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader">
+        <h1 class="glitch-text" data-text="NUBIA">NUBIA</h1>
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">NUBIA<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#store">Store</a></li>
+                <li><a href="#rules">Rules</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="animated-bg"></div>
+        <div class="hero-content hidden">
+            <h1 class="hero-title">NUBIA <span>SERVER</span></h1>
+            <p class="hero-subtitle">Semi Anarchy Survival Minecraft Bedrock Server</p>
+            
+            <div class="ip-container">
+                <div class="ip-box">
+                    <span class="ip-label">IP:</span>
+                    <span id="server-ip" class="ip-address">nubia.biz.id</span>
+                    <span class="ip-label ml">PORT:</span>
+                    <span class="ip-address">19193</span>
+                </div>
+                <button id="copy-btn" class="btn btn-outline" onclick="copyIP()">
+                    <i class="fas fa-copy"></i> Copy IP
+                </button>
+            </div>
+
+            <div class="hero-buttons">
+                <a href="minecraft://?addExternalServer=NubiaServer|nubia.biz.id:19193" class="btn btn-primary"><i class="fas fa-play"></i> Join Server</a>
+                <a href="#" class="btn btn-discord"><i class="fab fa-discord"></i> Discord</a>
+                <a href="#" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Server Status Section -->
+    <section id="status" class="status-section">
+        <div class="container hidden">
+            <div class="status-grid">
+                <div class="status-card glass">
+                    <i class="fas fa-server"></i>
+                    <h3>Status</h3>
+                    <p id="api-status" class="badge checking">Checking...</p>
+                </div>
+                <div class="status-card glass">
+                    <i class="fas fa-users"></i>
+                    <h3>Players</h3>
+                    <p id="api-players">--/--</p>
+                </div>
+                <div class="status-card glass">
+                    <i class="fas fa-code-branch"></i>
+                    <h3>Version</h3>
+                    <p id="api-version">Bedrock Latest</p>
+                </div>
+                <div class="status-card glass">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>Ping</h3>
+                    <p id="api-ping">-- ms</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section section-padding">
+        <div class="container hidden">
+            <h2 class="section-title">Server <span>Features</span></h2>
+            <div class="features-grid">
+                <!-- Dynamically generated or static features -->
+                <div class="feature-card glass"><i class="fas fa-coins"></i><h3>Economy</h3></div>
+                <div class="feature-card glass"><i class="fas fa-shopping-cart"></i><h3>Shop</h3></div>
+                <div class="feature-card glass"><i class="fas fa-users-cog"></i><h3>Clan</h3></div>
+                <div class="feature-card glass"><i class="fas fa-medal"></i><h3>BattlePass</h3></div>
+                <div class="feature-card glass"><i class="fas fa-briefcase"></i><h3>Backpack</h3></div>
+                <div class="feature-card glass"><i class="fas fa-university"></i><h3>Bank</h3></div>
+                <div class="feature-card glass"><i class="fas fa-gavel"></i><h3>Auction House</h3></div>
+                <div class="feature-card glass"><i class="fas fa-random"></i><h3>RTP</h3></div>
+                <div class="feature-card glass"><i class="fas fa-people-arrows"></i><h3>TPA</h3></div>
+                <div class="feature-card glass"><i class="fas fa-home"></i><h3>SetHome</h3></div>
+                <div class="feature-card glass"><i class="fas fa-crosshairs"></i><h3>PvP</h3></div>
+                <div class="feature-card glass"><i class="fas fa-calendar-star"></i><h3>Events</h3></div>
+                <div class="feature-card glass"><i class="fas fa-gift"></i><h3>Daily Rewards</h3></div>
+                <div class="feature-card glass"><i class="fas fa-trophy"></i><h3>Leaderboards</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Store Section -->
+    <section id="store" class="store-section section-padding">
+        <div class="container hidden">
+            <h2 class="section-title">Premium <span>Store</span></h2>
+            <div class="store-grid">
+                <div class="store-card glass">
+                    <div class="store-icon"><i class="fas fa-crown"></i></div>
+                    <h3>Ranks & VIP</h3>
+                    <a href="#" class="btn btn-outline btn-sm">View Ranks</a>
+                </div>
+                <div class="store-card glass">
+                    <div class="store-icon"><i class="fas fa-key"></i></div>
+                    <h3>Crate Keys</h3>
+                    <a href="#" class="btn btn-outline btn-sm">View Keys</a>
+                </div>
+                <div class="store-card glass">
+                    <div class="store-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Coins & Bundles</h3>
+                    <a href="#" class="btn btn-outline btn-sm">View Bundles</a>
+                </div>
+            </div>
+            
+            <div class="payment-methods glass">
+                <h3>Supported Payments</h3>
+                <div class="payment-icons">
+                    <span class="pay-badge"><i class="fas fa-qrcode"></i> QRIS</span>
+                    <span class="pay-badge"><i class="fas fa-wallet"></i> DANA</span>
+                    <span class="pay-badge"><i class="fas fa-mobile-alt"></i> OVO</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="news-section section-padding">
+        <div class="container hidden">
+            <h2 class="section-title">Latest <span>News</span></h2>
+            <div class="news-grid">
+                <div class="news-card glass">
+                    <div class="news-date">Aug 2026</div>
+                    <h3>Season 1 Launch</h3>
+                    <p>Welcome to the new era of Nubia Server! Economy reset, new BattlePass, and updated Clans.</p>
+                </div>
+                <div class="news-card glass">
+                    <div class="news-date">Jul 2026</div>
+                    <h3>Maintenance Complete</h3>
+                    <p>Server performance has been upgraded. RTP and Auction House bugs have been resolved.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rules Section -->
+    <section id="rules" class="rules-section section-padding">
+        <div class="container hidden">
+            <h2 class="section-title">Server <span>Rules</span></h2>
+            <div class="accordion glass">
+                <div class="accordion-item">
+                    <button class="accordion-btn">1. No Hacking or Exploits <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Any form of modified clients, x-ray, duping, or exploiting server bugs will result in a permanent ban. Play fair.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-btn">2. Semi-Anarchy Guidelines <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Griefing and PvP are allowed in the wild. However, lag machines or extreme server degradation is strictly prohibited.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-btn">3. Chat Rules <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>No spamming, extreme toxicity, doxxing, or advertising other servers. Keep the community respectful.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section section-padding">
+        <div class="container hidden">
+            <h2 class="section-title">Server <span>Gallery</span></h2>
+            <div class="gallery-grid">
+                <div class="gallery-item glass">
+                    <div class="gallery-img-placeholder">Spawn Area</div>
+                </div>
+                <div class="gallery-item glass">
+                    <div class="gallery-img-placeholder">PvP Arena</div>
+                </div>
+                <div class="gallery-item glass">
+                    <div class="gallery-img-placeholder">Shop</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section section-padding">
+        <div class="container hidden">
+            <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+            <div class="accordion glass">
+                <div class="accordion-item">
+                    <button class="accordion-btn">How do I join the server? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Open Minecraft Bedrock, go to Play > Servers > Add Server. Enter the IP: nubia.biz.id and Port: 19193.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-btn">Is this server Java or Bedrock? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Nubia Server is strictly built for Minecraft Bedrock Edition (Mobile, Console, Windows 10/11).</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-btn">How do I claim land? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Since this is a Semi-Anarchy server, traditional land claiming is disabled. Hide your bases well and defend them!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support / Socials -->
+    <section id="support" class="support-section section-padding">
+        <div class="container hidden">
+            <h2 class="section-title">Connect & <span>Support</span></h2>
+            <div class="support-grid">
+                <a href="#" class="support-card glass"><i class="fab fa-discord"></i> Discord</a>
+                <a href="#" class="support-card glass"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                <a href="#" class="support-card glass"><i class="fab fa-tiktok"></i> TikTok</a>
+                <a href="#" class="support-card glass"><i class="fas fa-link"></i> Linktree</a>
+                <a href="#" class="support-card glass"><i class="fas fa-donate"></i> Saweria</a>
+                <a href="#" class="support-card glass"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container glass">
+            <div class="footer-col">
+                <h3>NUBIA<span>.</span></h3>
+                <p>The ultimate Semi Anarchy Survival experience for Minecraft Bedrock.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#store">Store</a>
+                <a href="#rules">Rules</a>
+            </div>
+            <div class="footer-col">
+                <h3>Legal</h3>
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+                <p class="mojang-disclaimer">Not affiliated with Mojang AB.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NUBIA SERVER. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top & Toast -->
+    <button id="scroll-top" onclick="window.scrollTo(0,0)"><i class="fas fa-arrow-up"></i></button>
+    <div id="toast">IP Copied to Clipboard!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
